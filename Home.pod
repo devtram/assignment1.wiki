@@ -1,0 +1,208 @@
+
+
+<body class="container-fluid">
+     <nav class="nav topNav center-elm topNav a">
+         <ul>            
+             <li><a href="home.html">home</a></li>
+            <li><a href="shop.html">shop</a></li>
+            <li><a href="books.html">books</a></li>
+            <li><a href="kids.html">kids</a></li>
+            <li><a href="contact.html">contact</a></li>
+        </ul>
+
+    </nav>
+
+    <div class="row headerBG">Buy <span style="color:darkorange;">your</span></br>
+    favourite <span style="color:darkorange;">Books</span></br>
+    from <span style="color:darkorange;"> Here</span></div>
+    
+
+    <div class="row bg3-color">
+           <h1 style="text-align: center;font-size: 30px;">NEW <span style="color:darkorange;">PRODUCTS</span></h1> 
+           <p style="font-size: 16px; text-align: center"> There are many variations of passages of Lorem Ipsum available, but the majority have</br>
+            suffered lebmid alteration in some ledmid form</p>
+    </div>
+
+
+ <div class="container  ">
+    <div class="row center-elm">
+        <div class="col-md-2 col-xs-12 col-sm-5 productBox  col-lg-2">
+            <p class="ribbin">best saller</p>
+        </div>
+        <div class="col-md-2 col-xs-12  col-sm-5 productBox  col-lg-2">
+            <p class="ribbin">hot</p>
+        </div>
+        <div class="col-md-2 col-xs-12 col-sm-5 productBox  col-lg-2">
+            <p class="ribbin">best saller</p>
+        </div>
+        <div class="col-md-2 col-xs-12 col-sm-5 productBox col-lg-2">
+            <p class="ribbin">hot</p>
+        </div>
+
+    </div>
+
+ </div>
+
+    <div class="row bg5-color">
+        <h1 style="font-size: 40px;">STAY WITH US</h1>
+       <P syle="font-size:20px;">Subscribe to our newsletters now and stay up-to-date with new collections,</br>the latest lookbooks and exclusive offers.</P>
+      
+       <p class="txtinline">Enter your e-mail</p><input type="text"/>
+       <p class="txtinline">Subscribe</p><input type="text"/>
+    </div>
+
+    <div class="row bg3-color">
+        <h1 style="text-align: center; font-size: 30px;">ALL <span style="color:darkorange";>PRODUCTS</span></h1>
+        <p style="text-align: center; font-size: 16px;">There are many variations of passages of Lorem Ipsum available, but the majority have </br>suffered lebmid alteration in some ledmid form</p>
+    </div>
+
+<div class="container">
+    <div class="row bg6-color center-elm">
+        <ul>
+            <li><a href="all.html">ALL</a></li>
+            <li><a href="biography.html">BIOGRAPHY</a></li>
+            <li><a href="adventure.html">ADVENTURE</a></li>
+            <li><a href="children.html">CHILDREN</a></li>
+            <li><a href="cook.html">COOK</a></li>
+        </ul>
+    </div>
+    </div> 
+
+    <div class="container">
+        <div class="row center-elm">
+            <div class="col=md-3 productBox">
+                <p class="ribbin">best saller</p>
+            </div>
+            <div class="col=md-3 productBox">
+                <p class="ribbin">best saller</p>
+            </div>
+            <div class="col=md-3 productBox">
+                <p class="ribbin">best saller</p>
+            </div>
+            <div class="col=md-3 productBox">
+                <p class="ribbin">best saller</p>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="container">
+        <div class="row center-elm">
+            <div class="col-md-4 imgOverlayRndBox"  style="background-image:linear-gradient(rgba(0, 0, 255, 0.9), rgba(255, 255, 0, 0.5)),url('./img/audience.jpg');background-size:240%;" >
+                <p>Governmen </br> auctions</p>
+                <a class="clickbtn" href="click here.html">click here</a>
+            </div>
+            <div class="col-md-4 imgOverlayRndBox"  style="background-image: black, url('./img/audience.jpg');background-size:240%;" >
+                <p>Company </br> liquidation</p>
+                <a class="clickbtn" href="click here.html">click here</a>
+            </div>
+            <div class="col-md-4 imgOverlayRndBox"  style="background-image: black, url('./img/audience.jpg');background-size:240%; ">
+                <p>Discount </br> auctions</p>
+                <a class="clickbtn" href="click here.html">click here</a>
+            </div>
+            
+        </div>
+    </div>
+
+
+    <div class="container">
+        <div class="row center-elm category ">
+            <div class="col-md-12 col-sm-12 col-xs-12 clm-lg-12 mainclm">
+                <h1>Categories:</h1>
+                <ul>
+                    <li>Eng</li>
+                    <li>Urdu</li>
+                    <li>Maths</li>
+                    <li>Sci</li>
+                    <li>Phy</li>
+                    <li>Chem</li>
+                    <li>Bio</li>
+                </ul>
+            </div>
+            <div class="col-md-10 col-xs-12 mainclm clm2">
+                <h1>Live auctions:</h1>
+                <div class="row  carousel row-pd">
+                    <div class="col-md-3 col-sm-12 col-xs-12 col-lg-2 clm2b">
+                      
+                        <p>Government</p>
+                    </div>
+                    <div class="col-md-3 col-sm-12 col-xs-12 col-lg-2 clm2b">
+                        <p>Company</p>
+                    </div>
+                    <div class="col-md-3 col-sm-12 col-xs-12 col-lg-2 clm2b">
+                        <p>Discount</p>
+                    </div>
+                    <div class="col-md-3 col-sm-12 col-xs-12 col-lg-2 clm2b">
+                        <p>Payment</p>
+                    </div>
+    
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container">
+        <div class="row center-elm">
+            <div class="col-md-5 cateoverlay img1 _boxsize" >
+                <p>SNORKELING</p>
+            <hr style="border:solid white; width:10%;">
+            </div>
+            <div class="col-md-2 cateoverlay img2 _boxsize">
+                <p>MESSAGE</p>
+                <hr style="border:solid white; width:10%;">
+            </div>
+            <div class="col-md-5 cateoverlay img3 _boxsize">
+                <p>HIKING</p>
+                <hr style="border:solid white; width:10%;">
+            </div>
+            <div class="col-md-4 cateoverlay img4 _boxsize">
+                <p>TOUR</p>
+                <hr style="border:solid white; width:10%;">
+            </div>
+            <div class="col-md-5 cateoverlay img5 _boxsize">
+                <p>GASTRONOMY</p>
+                <hr style="border:solid white; width:10%;">
+            </div>
+            <div class="col-md-3 cateoverlay img6 _boxsize">
+                <p>SHOPPING</p>
+                <hr style="border:solid white; width:10%;">
+            </div>
+        </div>
+    </div>
+
+
+
+   
+            <div class="row center-elm block_pd">
+                <div class="col-md-5 cateoverlay img1 boxht" >
+                    <p>WINTER TYRES</p>
+                <hr style="border:solid white; width:10%;">
+                </div>
+                <div class="col-md-5 cateoverlay img2 boxht">
+                    <p>SUMMER TYRES</p>
+                    <hr style="border:solid white; width:10%;">
+                </div>
+                <div class="col-md-5 cateoverlay img3 boxht">
+                    <p>SPORTS TYRES</p>
+                    <hr style="border:solid white; width:10%;">
+                </div>
+                <div class="col-md-5 cateoverlay img4 boxht">
+                    <p>CUSTOM WHEELS</p>
+                    <hr style="border:solid white; width:10%;">
+                </div>
+             </div>
+       
+    
+
+        
+
+
+
+
+</body>
+
+
+
+
+</html>
