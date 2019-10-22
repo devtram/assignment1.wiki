@@ -1,16 +1,7 @@
 
 
 <body class="container-fluid">
-     <nav class="nav topNav center-elm topNav a">
-         <ul>            
-             <li><a href="home.html">home</a></li>
-            <li><a href="shop.html">shop</a></li>
-            <li><a href="books.html">books</a></li>
-            <li><a href="kids.html">kids</a></li>
-            <li><a href="contact.html">contact</a></li>
-        </ul>
 
-    </nav>
 
     <div class="row headerBG">Buy <span style="color:darkorange;">your</span></br>
     favourite <span style="color:darkorange;">Books</span></br>
